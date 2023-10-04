@@ -1,5 +1,3 @@
-# Getting Started
-
 To begin using the class to make requests to GIAE, you need to get your session cookie by logging in.
 First things first, you need to initialise the class:
 
