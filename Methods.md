@@ -8,6 +8,11 @@
 - **Returns:**
     - Establishes and returns a session for further API requests.
 
+### `logout()`
+
+- **Returns:**
+    - Revokes current session cookie.
+
 ## Uncategorized/Config
 
 ### `getEscola()`
