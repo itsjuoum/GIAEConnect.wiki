@@ -230,6 +230,11 @@
 - **Returns:**
     - Retrieves archived messages from the school.
 
+### `getPerfil()`
+
+- **Returns:**
+    - Retrieves profile information (associated email address and full name).
+
 ## **Note:**
 
 - Ensure that your server supports cURL for making HTTP requests.
